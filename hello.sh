@@ -2,7 +2,7 @@
 
 if [ "$#" -eq 1 ]
 then
-    echo "hi $1"
+    echo "Hello again $1"
 else
-    echo "need name as param"
+    echo "Please provide a name"
 fi
